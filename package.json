@@ -13,7 +13,7 @@
     "@crxjs/vite-plugin": "2.7.1",
     "@playwright/test": "1.65.1",
     "@types/chrome": "0.3.7",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "autoprefixer": "10.6.2",
     "daisyui": "5.7.50",
     "typescript": "5.9.3",
