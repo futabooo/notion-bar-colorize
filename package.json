@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "@crxjs/vite-plugin": "2.7.1",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@types/chrome": "0.3.7",
     "@types/node": "24.19.4",
     "autoprefixer": "10.6.2",
